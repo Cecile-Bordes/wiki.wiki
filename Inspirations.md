@@ -24,6 +24,8 @@ http://sendamessage.to/
 
 http://www.designdeservices.org/exemples/
 
+https://www.parabo.press
+
 ## Inspirations outils
 
 https://www.colorion.co/
@@ -37,6 +39,20 @@ https://icomoon.io/
 https://color.adobe.com/fr/create/color-wheel
 
 https://thenounproject.com/
+
+historiques de sites : http://web.archive.org/web/20110423000000*/http://motown.com/
+
+https://smallpdf.com/pdf-to-jpg
+
+https://putsmail.com/
+
+https://www.emailonacid.com/
+
+https://www.fotor.com/photo-editor-app/editor/basic
+
+https://pixlr.com/fr/x/
+
+https://www.deepl.com/translator
 
 ## Inspirations tutos
 
@@ -84,6 +100,8 @@ https://www.ultra-book.com/portfolios
 ## Inspirations validations pages
 
 https://developers.google.com/speed/pagespeed/insights/?hl=fr
+
+http://web-sniffer.net/
 
 
 
