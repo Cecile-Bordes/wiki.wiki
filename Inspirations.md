@@ -103,6 +103,7 @@ https://developers.google.com/speed/pagespeed/insights/?hl=fr
 
 http://web-sniffer.net/
 
+## Inspirations SEO
 
-
+https://search.google.com/test/rich-results?hl=fr
 
