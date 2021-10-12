@@ -109,6 +109,16 @@ https://developers.google.com/speed/pagespeed/insights/?hl=fr
 
 http://web-sniffer.net/
 
+https://gtmetrix.com/
+
+https://yellowlab.tools/
+
+https://search.google.com/test/mobile-friendly?hl=fr
+
+Console Chrome > Lighthouse
+
+https://validator.w3.org/#validate_by_upload
+
 ## Inspirations SEO
 
 https://search.google.com/test/rich-results?hl=fr
