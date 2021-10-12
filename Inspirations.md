@@ -32,6 +32,10 @@ http://ahmedessa.net/novu/index.html
 
 http://www.roccafiorewines.com/en/
 
+https://akaru.fr/about
+
+https://baptistecochard.ch/
+
 ## Inspirations outils
 
 https://www.colorion.co/
