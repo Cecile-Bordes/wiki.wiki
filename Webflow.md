@@ -127,14 +127,14 @@ Du code dans les settings 👍
     }
   
     .expertise-endetail img {
-   display:none;
-  }
+    display:none;
+    }
   
-  .expertise-endetail a img {
-   display:block;
-   width:auto;
-   height:42px;
-  }
+    .expertise-endetail a img {
+    display:block;
+    width:auto;
+    height:42px;
+    }
 
     }
     </style>
