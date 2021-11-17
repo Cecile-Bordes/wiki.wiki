@@ -136,11 +136,11 @@ Du code dans les settings 👍
    height:42px;
   }
 
-}
-</style>
+    }
+    </style>
 
-<script>
-document.addEventListener('DOMContentLoaded', function(){
+    <script>
+    document.addEventListener('DOMContentLoaded', function(){
     var top = document.getElementById('btn_top')
     top.addEventListener('click', function(e) {
 				var scrollTo = '#top'; // retrieve the hash using .attr()
@@ -171,62 +171,64 @@ document.addEventListener('DOMContentLoaded', function(){
             }, 500);
         }
     })
-})
-</script>
+    })
+    </script>
 
-<!-- Start of HubSpot Embed Code -->
-<script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/5485074.js"></script>
-<!-- End of HubSpot Embed Code -->
+    <!-- Start of HubSpot Embed Code -->
+    <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/5485074.js"></script>
+    <!-- End of HubSpot Embed Code -->
 
 ---
 
-<script type="text/javascript">   var gdprAppliesGlobally=!1;function addFrame(){if(!window.frames.__cmpLocator)if(document.body){var a=document.body,e=document.createElement("iframe");e.style="display:none",e.name="__cmpLocator",a.appendChild(e)}else setTimeout(addFrame,5)}function stubCMP(a,e,n){if(__cmp.a=__cmp.a||[],!a)return __cmp.a;"ping"===a?n({gdprAppliesGlobally:gdprAppliesGlobally,cmpLoaded:!1},!0):__cmp.a.push([a,e,n])}function cmpMsgHandler(d){var p="string"==typeof d.data,a=p?-1!==d.data.indexOf("__cmpCall")?JSON.parse(d.data):{}:d.data;if(a.__cmpCall){var c=a.__cmpCall;window.__cmp(c.command,c.parameter,function(a,e){var n={__cmpReturn:{returnValue:a,success:e,callId:c.callId}};d.source.postMessage(p?JSON.stringify(n):n,"*")})}}addFrame(),"function"!=typeof __cmp&&(window.__cmp=stubCMP,__cmp.msgHandler=cmpMsgHandler,window.addEventListener?window.addEventListener("message",cmpMsgHandler,!1):window.attachEvent("onmessage",cmpMsgHandler));</script>
-<script id="tc_script_261_1" src="https://www.chandago.com/aclib/aclistener.js"></script>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-P2KXVSQ');</script>
-  <!-- End Google Tag Manager -->
-<meta name="robots" content="max-snippet:160, max-image-preview:standard, max-video-preview:6">
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/ion-rangeslider/2.1.2/css/ion.rangeSlider.min.css">
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/ion-rangeslider/2.1.2/css/ion.rangeSlider.skinFlat.min.css">
-<style>
-/* Overrides for range slider skin */
-.irs {
+    <script type="text/javascript">   var gdprAppliesGlobally=!1;function addFrame(){if(!window.frames.__cmpLocator)if(document.body){var
+     a=document.body,e=document.createElement("iframe");e.style="display:none",e.name="__cmpLocator",a.appendChild(e)}else 
+    setTimeout(addFrame,5)}function stubCMP(a,e,n){if(__cmp.a=__cmp.a||[],!a)return __cmp.a;"ping"===a?n({gdprAppliesGlobally:gdprAppliesGlobally,cmpLoaded:!1},!0):__cmp.a.push([a,e,n])}function cmpMsgHandler(d){var p="string"==typeof d.data,a=p?-1!==d.data.indexOf("__cmpCall")?JSON.parse(d.data):{}:d.data;if(a.__cmpCall){var c=a.__cmpCall;window.__cmp(c.command,c.parameter,function(a,e){var n={__cmpReturn:{returnValue:a,success:e,callId:c.callId}};d.source.postMessage(p?JSON.stringify(n):n,"*")})}}addFrame(),"function"!=typeof __cmp&&(window.__cmp=stubCMP,__cmp.msgHandler=cmpMsgHandler,window.addEventListener?window.addEventListener("message",cmpMsgHandler,!1):window.attachEvent("onmessage",cmpMsgHandler));</script>
+    <script id="tc_script_261_1" src="https://www.chandago.com/aclib/aclistener.js"></script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-P2KXVSQ');</script>
+    <!-- End Google Tag Manager -->
+    <meta name="robots" content="max-snippet:160, max-image-preview:standard, max-video-preview:6">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/ion-rangeslider/2.1.2/css/ion.rangeSlider.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/ion-rangeslider/2.1.2/css/ion.rangeSlider.skinFlat.min.css">
+    <style>
+    /* Overrides for range slider skin */
+    .irs {
     height: 40px;
     margin-top: 15px;
     margin-bottom: 30px
-}
-.irs-with-grid {
+    }
+    .irs-with-grid {
     height: 85px
-}
-.irs-line {
+    }
+    .irs-line {
     height: 12px;
     top: 35px;
     
-}
-.irs-line-left {
+    }
+    .irs-line-left {
     height: 12px;
     background-position: 0 -30px
-}
-.irs-line-mid {
+    }
+    .irs-line-mid {
     height: 12px;
     background-position: 0 0
-}
-.irs-line-right {
+    }
+    .irs-line-right {
     height: 12px;
     background-position: 100% -30px
-}
-.irs-bar {
+    }
+    .irs-bar {
     height: 12px;
     top: 35px;
     background-position: 0 -60px;
     background-color: #6c33da;
     background-image: none;!important
-}
-.irs-bar-edge {
+    }
+    .irs-bar-edge {
     top: 35px;
     height: 12px;
     width: 15px;
@@ -236,39 +238,39 @@ document.addEventListener('DOMContentLoaded', function(){
 		-webkit-border-bottom-left-radius: 4px;
 		border-top-left-radius: 4px;
 		border-bottom-left-radius: 4px
-}
-.irs-line-mid, .irs-bar-edge, .irs-slider {
+    }
+    .irs-line-mid, .irs-bar-edge, .irs-slider {
     background: url(https://assets.website-files.com/5e0a0312ad6bad7928bfddd0/5e0df6e81520076fff7b5f1d_sprite-skin-flat3.png) no-repeat;
     background-size : cover;
-}
-.irs-line-right {
+    }
+    .irs-line-right {
     background: url(https://assets.website-files.com/5e0a0312ad6bad7928bfddd0/5e0df6e81520076fff7b5f1d_sprite-skin-flat3.png) repeat-x;
     background-position-y:-180px;    
-}
-.irs-line-left, .irs-bar {
+    }
+    .irs-line-left, .irs-bar {
     background: url(https://assets.website-files.com/5e0a0312ad6bad7928bfddd0/5e0df6e81520076fff7b5f1d_sprite-skin-flat3.png) repeat-x;
     background-position-y:-60px;    
-}
-.irs-line {
-  border: 1px solid #707070;
-  border-radius: 11px;
-}
-.irs-bar {
-  border-top: 1px solid #707070;
-  border-bottom: 1px solid #707070;
-  }
+    }
+    .irs-line {
+    border: 1px solid #707070;
+    border-radius: 11px;
+    }
+    .irs-bar {
+    border-top: 1px solid #707070;
+    border-bottom: 1px solid #707070;
+    }
 
   
-.irs-shadow {
+    .irs-shadow {
     height: 3px;
     top: 35px;
     background: #000;
     opacity: .25
-}
-.lt-ie9 .irs-shadow {
+    }
+    .lt-ie9 .irs-shadow {
     filter: alpha(opacity=25)
-}
-.irs-slider {
+    }
+    .irs-slider {
     width: 25px;
     height: 25px;
     top: 29px;
@@ -278,9 +280,9 @@ document.addEventListener('DOMContentLoaded', function(){
     border-radius: 100%;
     border:1px solid #707070;
     transition: background-color 200ms ease-in
-}
-.irs-slider.state_hover,
-.irs-slider:hover {
+    }
+    .irs-slider.state_hover,
+    .irs-slider:hover {
     width: 25px;
     height: 25px;
     top: 29px;
@@ -289,9 +291,9 @@ document.addEventListener('DOMContentLoaded', function(){
     background-color: #fff;
     border-radius: 100%;
     border:1px solid #707070;
-}
-.irs-min,
-.irs-max {
+    }
+    .irs-min,
+    .irs-max {
     color: #999;
     font-size: 0.9em;
     line-height: 1em;
@@ -302,10 +304,10 @@ document.addEventListener('DOMContentLoaded', function(){
     background: #e1e4e9;
     -moz-border-radius: 4px;
     border-radius: 4px
-}
-.irs-from,
-.irs-to,
-.irs-single {
+    }
+    .irs-from,
+    .irs-to,
+    .irs-single {
     color: #fff;
     font-size: 0.9em;
     line-height: 1em;
@@ -315,10 +317,10 @@ document.addEventListener('DOMContentLoaded', function(){
     background: #edd580;
     -moz-border-radius: 4px;
     border-radius: 4px
-}
-.irs-from:after,
-.irs-to:after,
-.irs-single:after {
+    }
+    .irs-from:after,
+    .irs-to:after,
+    .irs-single:after {
     position: absolute;
     display: block;
     content: "";
@@ -330,39 +332,39 @@ document.addEventListener('DOMContentLoaded', function(){
     overflow: hidden;
     border: 3px solid transparent;
     border-top-color: #edd580;
-}
-.irs-grid-pol {
+    }
+    .irs-grid-pol {
     background: #e1e4e9
-}
-.irs-grid-text {
+    }
+    .irs-grid-text {
     color: #999
-}
-/* Getting rid of that ugly textarea resize-corner */
-textarea {
-resize: none
-}
-/* textarea scrollbar fixings */
-textarea.area.field.w-input::-webkit-scrollbar {
+    }
+    /* Getting rid of that ugly textarea resize-corner */
+    textarea {
+    resize: none
+    }
+    /* textarea scrollbar fixings */
+    textarea.area.field.w-input::-webkit-scrollbar {
     width: 14px;
     height: 18px;
-}
-textarea.area.field.w-input::-webkit-scrollbar-thumb {
+    }
+    textarea.area.field.w-input::-webkit-scrollbar-thumb {
     height: 6px;
     border: 4px solid rgba(0, 0, 0, 0);
     background-clip: padding-box;
     -webkit-border-radius: 7px;
     background-color: #6c33da;
     -webkit-box-shadow: inset -1px -1px 0px rgba(0, 0, 0, 0.05), inset 1px 1px 0px rgba(0, 0, 0, 0.05);
-}
-textarea.area.field.w-input::-webkit-scrollbar-button {
+    }
+    textarea.area.field.w-input::-webkit-scrollbar-button {
     width: 0;
     height: 0;
     display: none;
-}
-textarea.area.field.w-input::-webkit-scrollbar-corner {
+    }
+    textarea.area.field.w-input::-webkit-scrollbar-corner {
     background-color: transparent;
-}
-</style>
-<script type="text/javascript">
-  "use strict";!function(){var e=function(){var e,t="__tcfapiLocator",a=[],n=window;for(;n;){try{if(n.frames[t]){e=n;break}}catch(e){}if(n===window.top)break;n=n.parent}e||(!function e(){var a=n.document,r=!!n.frames[t];if(!r)if(a.body){var s=a.createElement("iframe");s.style.cssText="display:none",s.name=t,a.body.appendChild(s)}else setTimeout(e,5);return!r}(),n.__tcfapi=function(){for(var e,t=arguments.length,n=new Array(t),r=0;r<t;r++)n[r]=arguments[r];if(!n.length)return a;if("setGdprApplies"===n[0])n.length>3&&2===parseInt(n[1],10)&&"boolean"==typeof n[3]&&(e=n[3],"function"==typeof n[2]&&n[2]("set",!0));else if("ping"===n[0]){var s={gdprApplies:e,cmpLoaded:!1,cmpStatus:"stub"};"function"==typeof n[2]&&n[2](s)}else a.push(n)},n.addEventListener("message",(function(e){var t="string"==typeof e.data,a={};try{a=t?JSON.parse(e.data):e.data}catch(e){}var n=a.__tcfapiCall;n&&window.__tcfapi(n.command,n.version,(function(a,r){var s={__tcfapiReturn:{returnValue:a,success:r,callId:n.callId}};t&&(s=JSON.stringify(s)),e&&e.source&&e.source.postMessage&&e.source.postMessage(s,"*")}),n.parameter)}),!1))};"undefined"!=typeof module?module.exports=e:e()}();
-  </script>
+    }
+    </style>
+    <script type="text/javascript">
+    "use strict";!function(){var e=function(){var e,t="__tcfapiLocator",a=[],n=window;for(;n;){try{if(n.frames[t]){e=n;break}}catch(e){}if(n===window.top)break;n=n.parent}e||(!function e(){var a=n.document,r=!!n.frames[t];if(!r)if(a.body){var s=a.createElement("iframe");s.style.cssText="display:none",s.name=t,a.body.appendChild(s)}else setTimeout(e,5);return!r}(),n.__tcfapi=function(){for(var e,t=arguments.length,n=new Array(t),r=0;r<t;r++)n[r]=arguments[r];if(!n.length)return a;if("setGdprApplies"===n[0])n.length>3&&2===parseInt(n[1],10)&&"boolean"==typeof n[3]&&(e=n[3],"function"==typeof n[2]&&n[2]("set",!0));else if("ping"===n[0]){var s={gdprApplies:e,cmpLoaded:!1,cmpStatus:"stub"};"function"==typeof n[2]&&n[2](s)}else a.push(n)},n.addEventListener("message",(function(e){var t="string"==typeof e.data,a={};try{a=t?JSON.parse(e.data):e.data}catch(e){}var n=a.__tcfapiCall;n&&window.__tcfapi(n.command,n.version,(function(a,r){var s={__tcfapiReturn:{returnValue:a,success:r,callId:n.callId}};t&&(s=JSON.stringify(s)),e&&e.source&&e.source.postMessage&&e.source.postMessage(s,"*")}),n.parameter)}),!1))};"undefined"!=typeof module?module.exports=e:e()}();
+    </script>
