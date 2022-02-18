@@ -54,6 +54,10 @@ https://webflow.com/website/Project-Countdown
 Forms :
 https://webflow.com/website/Multi-Step-Form
 
+Simulateur : 
+https://jquery-calculator.webflow.io/
+
+
 Template 1 page :
 https://webflow.com/website/Krunch-Agency-Landing-Page-Template
 https://webflow.com/website/weatherzip
