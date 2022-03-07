@@ -56,6 +56,13 @@ https://webflow.com/website/Multi-Step-Form
 
 Simulateur : 
 https://jquery-calculator.webflow.io/
+https://webflow.com/website/Calculator-jug3qtnl
+
+circular text : 
+https://webflow.com/website/Trendy-AF-Circular-Text
+
+step progress : 
+https://webflow.com/website/Trendy-AF-Circular-Text
 
 Calendar : 
 https://webflow.com/website/Minimal-Viable-Portfolio-for-Freelance-Business-Month-2020
@@ -96,6 +103,7 @@ burger : https://webflow.com/website/Drake-Hero-Section
 ___
 job board : https://cms-job-board-2.webflow.io/
 Trop beau : https://webflow.com/website/COVILLA-Cloneable-CMS-Template
+UI KIT : https://webflow.com/website/Prospero-Ecommerce-UI-Kit
 compteur : https://webflow.com/website/virtual-register
 
 Edit
