@@ -37,10 +37,16 @@ Créer dans windows l'arborescence suivante : C:\Projets\Git\
 
 
 `cd ../../Projets/Git`
+
 `clip < pnom ~/.ssh/id_rsa.pub`
+
 `git clone git@github.com:Cecile-Bordes/portfolio-2021.git portfolio-2021`
 
 > Par défaut, le projet est cloné dans C:\Utilisateurs\nomutilisateur
+
+**Créer une nouvelle branche à partir d'une autre : **
+
+`git clone git@github.com:BevouacOrg/front-biens.git -b V2-fiche (nom branche) t (nom dossier)`
 
 ## Workflow
 
