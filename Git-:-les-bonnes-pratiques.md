@@ -48,6 +48,10 @@ Créer dans windows l'arborescence suivante : C:\Projets\Git\
 
 `git clone git@github.com:NomRepo/blabla.git -b master (nom branche) t (nom dossier)`
 
+`git clone <url> --branch <branch> --single-branch [<folder>]`
+
+`git checkout -b (nouvelle-branch) (branch-existante)`
+
 ## Workflow
 
 ### Règles
