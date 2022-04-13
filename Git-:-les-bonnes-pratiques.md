@@ -46,7 +46,7 @@ Créer dans windows l'arborescence suivante : C:\Projets\Git\
 
 **Créer une nouvelle branche à partir d'une autre : **
 
-`git clone git@github.com:BevouacOrg/front-biens.git -b V2-fiche (nom branche) t (nom dossier)`
+`git clone git@github.com:NomRepo/blabla.git -b master (nom branche) t (nom dossier)`
 
 ## Workflow
 
