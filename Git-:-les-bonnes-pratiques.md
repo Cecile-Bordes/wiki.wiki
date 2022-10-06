@@ -171,3 +171,18 @@ Ouvrir le logiciel wampserver64
 
 [http://delicious-insights.com/talks/blend2014-git-protips/#/](http://delicious-insights.com/talks/blend2014-git-protips/#/)
 [http://www.git-tower.com/blog/git-cheat-sheet-detail/](http://www.git-tower.com/blog/git-cheat-sheet-detail/)
+
+Conférence Paris Web 2022
+
+git rebase -abort : permet d'arrêter le rebase
+rebase : réecrit l'historique sur 1 seule branch, fusion.
+git push -force : car git ne comprend pas l'historique quand on fait un rebase.
+git push -force-with-lease : petit sécurité
+git reflog : sommaire
+git reset HEAD{9} : on arrête le rebase au checkout de la feature
+git rebase -i branch : editeur de texte des commits
+drop : on ignore ces commit pour eviter les conflits quand 3 branchs à rebase.
+bisect : recherche dichotomie
+git bisect bad bad_ref
+git bisect good good_ref
+git bisect reset
