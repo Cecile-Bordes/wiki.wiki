@@ -110,7 +110,7 @@ Merger sa branche dans master
 
 ## Compiler le Scss
 cd src/assets/scss
-sass  --watch base.scss:../../public/assets/css/base.css --style compressed // creation du .css et compression
+sass  --watch base.scss:../../../public/assets/css/base.css --style compressed // creation du .css et compression
 
 ## Faire une release
 
