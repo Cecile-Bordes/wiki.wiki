@@ -109,8 +109,9 @@ Merger sa branche dans master
 `git push origin master`
 
 ## Compiler le Scss
-cd src/assets/scss
-sass  --watch base.scss:../../../public/assets/css/base.css --style compressed // creation du .css et compression
+`cd src/assets/scss`
+`sass  --watch base.scss:../../../public/assets/css/base.css --style compressed` 
+// creation du .css et compression
 
 ## Faire une release
 
