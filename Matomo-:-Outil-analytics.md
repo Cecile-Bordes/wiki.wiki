@@ -1,0 +1,25 @@
+Matomo : [https://www.udemy.com/course/matomo-analytics-analyse-audience-site-web-guide-complet/](https://www.udemy.com/course/matomo-analytics-analyse-audience-site-web-guide-complet/)
+Les autres formations en ligne : [formation.sollya.fr](formation.sollya.fr)
+
+slides de la formation : [Google drive](https://drive.google.com/file/d/1P4u-3KuvYOACJDaBgB-1sJY3tiONmNB9/view)
+FAQ : https://formations-sollya.notion.site/FAQ-Formation-Matomo-Web-Analytics-8278c4b72ca245c5b4004dec84a5dea0
+
+Les KPIs (indicateurs clés de performances)
+Mesurer les contenus les plus populaires
+Quelle formation marche le mieux
+
+Matomo respecte la RGPD, on est propriétaire de la donnée et on peut l'heberger ou on veut.
+Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
+
+## Plugin pour wordpress
+
+[Matomo analytics for wordpress](https://fr.wordpress.org/plugins/matomo/)
+
+[WP Matomo integration](https://fr.wordpress.org/plugins/wp-piwik/) : si Matomo est installé de façon classique pour un autre site et qu'on veut lié notre wordpress à celui-ci.
+
+## Installation classique
+
+[Matomo classique](https://fr.matomo.org/matomo-on-premise/)
+
+
+
