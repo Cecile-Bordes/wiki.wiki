@@ -20,6 +20,14 @@ Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com
 ## Installation classique
 
 [Matomo classique](https://fr.matomo.org/matomo-on-premise/)
+dezipper le fichier, le mettre par ftp dans un dossier du site se nommant "matomo"
+Créer une base de donnée MySQL.
+Créer un user pour cette base de donnée
+Ajouter ce user à cette base de donnée avec tous les droits
 
+Aller sur l'url : https://www.monsite.com/matomo/
+
+Tout configurer
+Installer ensuite le code de suivi
 
 
