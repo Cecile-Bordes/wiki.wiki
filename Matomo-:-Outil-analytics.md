@@ -28,6 +28,9 @@ Ajouter ce user à cette base de donnée avec tous les droits
 Aller sur l'url : https://www.monsite.com/matomo/
 
 Tout configurer
-Installer ensuite le code de suivi
 
 Toutes les anciennes versions de Matomo : [https://builds.piwik.org/](https://builds.piwik.org/)
+
+Installer ensuite le code de suivi
+
+Plugins : https://matomo.org/subcategory/cms/
