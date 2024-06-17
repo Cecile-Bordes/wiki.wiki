@@ -56,3 +56,8 @@ Ou de façon manuelle avec le code de suivi :
 ### Accès aux plugins : 
 
 [https://plugins.matomo.org/](https://plugins.matomo.org/)
+
+Supprimer des stats l'équipe et soit même afin de ne rien fausser : 
+
+Paramètres > Site web > Paramètre > encart gris à droite, on trouve son adresse IP.
+Sinon, aller sur ce site : https://whatismyipaddress.com/fr/mon-ip
