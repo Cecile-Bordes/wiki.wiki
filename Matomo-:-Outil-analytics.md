@@ -52,3 +52,7 @@ Ou de façon manuelle avec le code de suivi :
   `})();`
 `</script>`
 `<!-- End Matomo Code -->`
+
+### Accès aux plugins : 
+
+[https://plugins.matomo.org/](https://plugins.matomo.org/)
