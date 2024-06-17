@@ -57,7 +57,10 @@ Ou de façon manuelle avec le code de suivi :
 
 [https://plugins.matomo.org/](https://plugins.matomo.org/)
 
-Supprimer des stats l'équipe et soit même afin de ne rien fausser : 
+### Supprimer des stats l'équipe et soit même afin de ne rien fausser : 
 
 Paramètres > Site web > Paramètre > encart gris à droite, on trouve son adresse IP.
 Sinon, aller sur ce site : https://whatismyipaddress.com/fr/mon-ip
+
+Ensuite aller dans la section "Liste globale des IPs Exclues" et entrer votre IP.
+
