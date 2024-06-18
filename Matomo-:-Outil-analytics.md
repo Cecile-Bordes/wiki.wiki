@@ -72,8 +72,6 @@ Accèder en https
 Ajouter dans le robots.txt : 
 
 `# start of file
-
 user-agent: *
-
 Disallow: /matomo*`
 
