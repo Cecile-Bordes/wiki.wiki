@@ -68,8 +68,10 @@ Ensuite aller dans la section "Liste globale des IPs Exclues" et entrer votre IP
 ### Sécuriser le site : 
 
 Accèder en https
+
 Ajouter dans le robots.txt : 
-`# start of file`
-`user-agent: *`
-`Disallow: /matomo*`
+
+`# start of file
+user-agent: *
+Disallow: /matomo*`
 
