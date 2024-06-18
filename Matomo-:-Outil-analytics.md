@@ -75,3 +75,6 @@ Ajouter dans le robots.txt :
 user-agent: *
 Disallow: /matomo*`
 
+### Le RGPD : 
+
+Comprendre le RGPD : https://youtu.be/sO46w9h2PFg
