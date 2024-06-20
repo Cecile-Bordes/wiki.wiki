@@ -78,3 +78,11 @@ Disallow: /matomo*`
 ### Le RGPD : 
 
 Comprendre le RGPD : https://youtu.be/sO46w9h2PFg
+
+Aller dans l'onglet vie privée > Anonimiser les données et cocher rendre anonyme les adresses IP des utilisateurs.
+2 bytes nous permet d'avoir l'IP de la ville ce qui est suffisant
+Et on coche Oui à la question d'après.
+
+Mettre dans la page des mentions légales le code que l'on va trouver dans l'onglet Vie Privée > Désinscription des utilisateurs
+
+
