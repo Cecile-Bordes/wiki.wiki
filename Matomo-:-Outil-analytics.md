@@ -84,5 +84,7 @@ Aller dans l'onglet vie privée > Anonimiser les données et cocher rendre anony
 Et on coche Oui à la question d'après.
 
 Mettre dans la page des mentions légales le code que l'on va trouver dans l'onglet Vie Privée > Désinscription des utilisateurs
+Cocher "Activer la prise en charge de "Ne pas Suivre" 
+
 
 
