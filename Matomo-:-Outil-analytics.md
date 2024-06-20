@@ -86,5 +86,6 @@ Et on coche Oui à la question d'après.
 Mettre dans la page des mentions légales le code que l'on va trouver dans l'onglet Vie Privée > Désinscription des utilisateurs
 Cocher "Activer la prise en charge de "Ne pas Suivre" 
 
+Dans systeme > Paramètres généraux > live, cocher "Désactiver le journal des visites et le profil du visiteur"
 
 
