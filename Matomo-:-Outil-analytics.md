@@ -90,4 +90,10 @@ Dans systeme > Paramètres généraux > live, cocher "Désactiver le journal des
 
 Paramètres > Site web > Gérer > E-commerce : Mettre sur "N'est pas un site e-commerce"
 
+- Quels sont les objectifs de votre site ?
+- Objectifs et KPIs : 
+Vendre plus de formations : Combien de formations vendues
+Avoir plus d'inscription à la newsletter : Nombre d'abonnés / d'arrivées à la page de confirmation d'inscription
+
+
 
