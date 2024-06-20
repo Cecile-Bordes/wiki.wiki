@@ -88,4 +88,6 @@ Cocher "Activer la prise en charge de "Ne pas Suivre"
 
 Dans systeme > Paramètres généraux > live, cocher "Désactiver le journal des visites et le profil du visiteur"
 
+Paramètres > Site web > Gérer > E-commerce : Mettre sur "N'est pas un site e-commerce"
+
 
