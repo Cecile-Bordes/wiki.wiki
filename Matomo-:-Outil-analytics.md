@@ -97,14 +97,19 @@ Avoir plus d'inscription à la newsletter : Nombre d'abonnés / d'arrivées à l
 Avoir plus de ventes par affiliation.
 - Priorisation des objectifs
 
-Exemples de sites avec des KPIs : https://docs.google.com/document/d/1DSVjsqiN7PzuxK3zzDV2cy7Wxrha8iMYcmYhXoU1w9s/edit#heading=h.hp3r2xi0uqmi
+**Exemples de sites avec des KPIs : **
+https://docs.google.com/document/d/1DSVjsqiN7PzuxK3zzDV2cy7Wxrha8iMYcmYhXoU1w9s/edit#heading=h.hp3r2xi0uqmi
 
-Analyse des données : 
+### Analyse des données : 
 
 Aller dans l'onglet "visiteurs" > Provenance par pays.
 Lorsque l'on survole les pays, on voit un graph vert, cliquer dessus.
 Une lightboxe s'ouvre, on peut voir d'autres graphs en cliquant sur Visites, visiteurs uniques, Actions, ...
 On peut faire des comparaisons de graphs en cliquant sur le lien "selectionner une autre ligne à comparer"
 
+Tableau de bord : 
 
+Aller dans l'onglet "tableau de bord" > Cliquer en haut à droite sur tableau de bord, puis sur Kpi et cliquer sur Métrique Kpi afin d'ajouter ce widget au tableau de bord.
+
+Exemples de tableaux de bord : https://docs.google.com/document/d/1AgZ7qw6ipL7SB0JziOmNRCUzlxf8A4WqWhYwzI3oe6k/edit#heading=h.hp3r2xi0uqmi
 
