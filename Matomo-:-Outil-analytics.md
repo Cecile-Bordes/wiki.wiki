@@ -94,6 +94,17 @@ Paramètres > Site web > Gérer > E-commerce : Mettre sur "N'est pas un site e-c
 - Objectifs et KPIs : 
 Vendre plus de formations : Combien de formations vendues
 Avoir plus d'inscription à la newsletter : Nombre d'abonnés / d'arrivées à la page de confirmation d'inscription
+Avoir plus de ventes par affiliation.
+- Priorisation des objectifs
+
+Exemples de sites avec des KPIs : https://docs.google.com/document/d/1DSVjsqiN7PzuxK3zzDV2cy7Wxrha8iMYcmYhXoU1w9s/edit#heading=h.hp3r2xi0uqmi
+
+Analyse des données : 
+
+Aller dans l'onglet "visiteurs" > Provenance par pays.
+Lorsque l'on survole les pays, on voit un graph vert, cliquer dessus.
+Une lightboxe s'ouvre, on peut voir d'autres graphs en cliquant sur Visites, visiteurs uniques, Actions, ...
+On peut faire des comparaisons de graphs en cliquant sur le lien "selectionner une autre ligne à comparer"
 
 
 
