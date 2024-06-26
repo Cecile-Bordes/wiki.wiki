@@ -78,6 +78,8 @@ https://khaledkzy.github.io/pixel-vh-vw-converter/
 
 https://www.freeconvert.com/fr/jpg-to-webp
 
+https://finsweet.com/
+
 ## Inspirations tutos
 
 https://www.cssdesignawards.com/
@@ -142,4 +144,10 @@ https://validator.w3.org/#validate_by_upload
 ## Inspirations SEO
 
 https://search.google.com/test/rich-results?hl=fr
+
+## Communication
+
+https://www.officeriders.com/fr
+
+https://www.my-event.com/
 
