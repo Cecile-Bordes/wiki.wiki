@@ -72,6 +72,12 @@ https://showcased.webflow.io/
 
 https://webflow.com/made-in-webflow/popular
 
+https://convertio.co/fr/
+
+https://khaledkzy.github.io/pixel-vh-vw-converter/
+
+https://www.freeconvert.com/fr/jpg-to-webp
+
 ## Inspirations tutos
 
 https://www.cssdesignawards.com/
@@ -101,6 +107,8 @@ PSD : http://ui-cloud.com/
 Free Vectors : https://www.freepik.com/
 
 https://dribbble.com/
+
+https://designs.ai/fr
 
 
 ## Inspirations guides de styles
