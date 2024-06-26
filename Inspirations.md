@@ -145,6 +145,20 @@ https://validator.w3.org/#validate_by_upload
 
 https://search.google.com/test/rich-results?hl=fr
 
+https://www.siteliner.com/
+
+https://validator.schema.org/
+
+https://analytics.google.com/analytics/web/#/p335033585/reports/intelligenthome
+
+https://tagmanager.google.com/
+
+https://www.ville-loudeac.fr/#
+
+https://boryl.notion.site/Plan-de-Taggage-Formation-Compl-te-avec-Exemples-2022-24520f0dba134887a5f85c46b14af325
+
+https://search.google.com/test/rich-results?utm_source=support.google.com/webmasters/&utm_medium=referral&utm_campaign=7445569
+
 ## Communication
 
 https://www.officeriders.com/fr
