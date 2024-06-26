@@ -80,6 +80,8 @@ https://www.freeconvert.com/fr/jpg-to-webp
 
 https://finsweet.com/
 
+https://chatgpt.com/auth/login
+
 ## Inspirations tutos
 
 https://www.cssdesignawards.com/
