@@ -36,6 +36,8 @@ https://akaru.fr/about
 
 https://baptistecochard.ch/
 
+https://www.onlinewebfonts.com/icon/
+
 ## Inspirations outils
 
 https://www.colorion.co/
@@ -63,6 +65,12 @@ https://www.fotor.com/photo-editor-app/editor/basic
 https://pixlr.com/fr/x/
 
 https://www.deepl.com/translator
+
+https://nekocalc.com/fr/px-a-em-convertisseur
+
+https://showcased.webflow.io/
+
+https://webflow.com/made-in-webflow/popular
 
 ## Inspirations tutos
 
