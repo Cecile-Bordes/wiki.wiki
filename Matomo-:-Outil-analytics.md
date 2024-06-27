@@ -107,9 +107,30 @@ Lorsque l'on survole les pays, on voit un graph vert, cliquer dessus.
 Une lightboxe s'ouvre, on peut voir d'autres graphs en cliquant sur Visites, visiteurs uniques, Actions, ...
 On peut faire des comparaisons de graphs en cliquant sur le lien "selectionner une autre ligne à comparer"
 
-Tableau de bord : 
+### Tableau de bord : 
 
 Aller dans l'onglet "tableau de bord" > Cliquer en haut à droite sur tableau de bord, puis sur Kpi et cliquer sur Métrique Kpi afin d'ajouter ce widget au tableau de bord.
 
 Exemples de tableaux de bord : https://docs.google.com/document/d/1AgZ7qw6ipL7SB0JziOmNRCUzlxf8A4WqWhYwzI3oe6k/edit#heading=h.hp3r2xi0uqmi
+
+### Onglet Horaires dans Visiteurs : 
+
+Onglet intéressant, pour notament publier les articles de Blog à l'horaire dans la journée ou il y a le plus de visiteurs.
+
+**Les personnas marketing : **
+
+[https://www.sollya.fr/apprendre-marketing/comment-creer-son-persona-marketing-les-differentes-methodes/](https://www.sollya.fr/apprendre-marketing/comment-creer-son-persona-marketing-les-differentes-methodes/)
+
+## Comportement : 
+
+Pages : on peut classer les plus vues et regarder le temps passé.
+Utile pour voir les pages les plus populaires
+
+Pages d'entrée : utile pour voir par exemple si les landings pages sont bien utilisées par exemple.
+Si la page d'entrée et de sortie la plus vue est par exemple une landing page, cela pourrait permettre de retravailler le maillage interne de cette page afin que le parcours utilisateur soit plus long.
+
+Recherche sur le site : Il y a de la data uniquement si il y a un moteur de recherche sur le site même. Utilise pour connaitre les mots clés les plus utilisés par une personne. On peut utiliser cette donnée pour créer du contenu en partant des mots clés.
+
+Transition : Nous permet de savoir d'ou vient un utilisateur qui est sur telle page et ou il va par la suite.
+Utiliser le plugin payant "user flow" pour avoir cela sur des groupes de pages
 
