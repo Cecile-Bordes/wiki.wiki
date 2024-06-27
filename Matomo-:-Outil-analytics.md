@@ -123,14 +123,29 @@ Onglet intéressant, pour notament publier les articles de Blog à l'horaire dan
 
 ## Comportement : 
 
-Pages : on peut classer les plus vues et regarder le temps passé.
+**Pages** : on peut classer les plus vues et regarder le temps passé.
 Utile pour voir les pages les plus populaires
 
-Pages d'entrée : utile pour voir par exemple si les landings pages sont bien utilisées par exemple.
+**Pages d'entrée** : utile pour voir par exemple si les landings pages sont bien utilisées par exemple.
 Si la page d'entrée et de sortie la plus vue est par exemple une landing page, cela pourrait permettre de retravailler le maillage interne de cette page afin que le parcours utilisateur soit plus long.
 
-Recherche sur le site : Il y a de la data uniquement si il y a un moteur de recherche sur le site même. Utilise pour connaitre les mots clés les plus utilisés par une personne. On peut utiliser cette donnée pour créer du contenu en partant des mots clés.
+**Recherche sur le site** : Il y a de la data uniquement si il y a un moteur de recherche sur le site même. Utilise pour connaitre les mots clés les plus utilisés par une personne. On peut utiliser cette donnée pour créer du contenu en partant des mots clés.
 
-Transition : Nous permet de savoir d'ou vient un utilisateur qui est sur telle page et ou il va par la suite.
+**Transition** : Nous permet de savoir d'ou vient un utilisateur qui est sur telle page et ou il va par la suite.
 Utiliser le plugin payant "user flow" pour avoir cela sur des groupes de pages
 
+**Performances** : lighthouse de la console log
+
+[Les principes de l'écocnception web](https://www.sollya.fr/ethique-numerique/principes-ecoconception-web/)
+
+[Video ecoconception web](https://www.youtube.com/watch?v=QzjlghHXKng)
+
+[Optimisation des images web](https://www.sollya.fr/apprendre-marketing/optimisation-image-web-tutoriel/)
+
+### Mesurer les KPIs avec l'onglet "acquisition"
+
+Recapitulatif : Nous donne une saisonnalité d'accès au site (pratique pour définir de faire des posts sur les reseaux sociaux plutôt tel jour ou tel autre pour les envois de newsletter.
+
+Campagne : suivi des campagnes marketing
+
+[Comment bien choisir ses mots clés en SEO](https://www.sollya.fr/apprendre-marketing/comment-bien-choisir-mots-clefs-seo-video/)
