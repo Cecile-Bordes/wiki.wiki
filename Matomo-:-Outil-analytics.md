@@ -75,7 +75,7 @@ Ajouter dans le robots.txt :
 user-agent: *
 Disallow: /matomo*`
 
-### Le RGPD : 
+## Le RGPD : 
 
 Comprendre le RGPD : https://youtu.be/sO46w9h2PFg
 
@@ -100,7 +100,7 @@ Avoir plus de ventes par affiliation.
 **Exemples de sites avec des KPIs : **
 https://docs.google.com/document/d/1DSVjsqiN7PzuxK3zzDV2cy7Wxrha8iMYcmYhXoU1w9s/edit#heading=h.hp3r2xi0uqmi
 
-### Analyse des données : 
+## Analyse des données : 
 
 Aller dans l'onglet "visiteurs" > Provenance par pays.
 Lorsque l'on survole les pays, on voit un graph vert, cliquer dessus.
@@ -142,7 +142,7 @@ Utiliser le plugin payant "user flow" pour avoir cela sur des groupes de pages
 
 [Optimisation des images web](https://www.sollya.fr/apprendre-marketing/optimisation-image-web-tutoriel/)
 
-### Mesurer les KPIs avec l'onglet "acquisition"
+## Mesurer les KPIs avec l'onglet "acquisition"
 
 Recapitulatif : Nous donne une saisonnalité d'accès au site (pratique pour définir de faire des posts sur les reseaux sociaux plutôt tel jour ou tel autre pour les envois de newsletter.
 
@@ -150,5 +150,29 @@ Campagne : suivi des campagnes marketing
 
 [Comment bien choisir ses mots clés en SEO](https://www.sollya.fr/apprendre-marketing/comment-bien-choisir-mots-clefs-seo-video/)
 
-Batisseur d'url de campagnes : afin de construire des campagnes marketing
+## Batisseur d'url de campagnes : afin de construire des campagnes marketing
+
+Toujours dans l'onglet acquisition
+Il suffit de remplir au moins les 2 premiers input puis de générer l'url 
+https://jabstudio.fr/?mtm_campaign=campagne-reduction
+
+## Les objectifs : 
+
+Dans objectifs > Créer les objectifs
+L'objectif peut être de répondre à un formulaire de contacts, de s'inscrire à une newsletter, de lire des articles, d'acheter des formations, ...
+Revenu de l'objectif : c'est un chiffre qui correspond à un score
+
+[Les KPIs principaux](https://docs.google.com/document/d/1UQiM67U5BzsEbKxzzx-_ic87Y4gVOEivPzMeeHD_aE4/edit#heading=h.hp3r2xi0uqmi)
+
+## Les annotations : 
+
+Permet d'ajouter un évènement sur mon graphique. Par exemple "refonte graphique du site".
+
+Aller dans visiteurs  > Recapitulatif
+Cliquer sur l'icone commentaires puis sur "créer une nouvelle anotation".
+
+## Les segments personnalisés
+
+
+
 
