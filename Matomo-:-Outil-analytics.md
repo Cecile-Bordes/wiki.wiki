@@ -149,3 +149,6 @@ Recapitulatif : Nous donne une saisonnalité d'accès au site (pratique pour dé
 Campagne : suivi des campagnes marketing
 
 [Comment bien choisir ses mots clés en SEO](https://www.sollya.fr/apprendre-marketing/comment-bien-choisir-mots-clefs-seo-video/)
+
+Batisseur d'url de campagnes : afin de construire des campagnes marketing
+
