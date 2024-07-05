@@ -216,6 +216,7 @@ Pour le suivi, le mieux est de faire un tableau avec les colonnes suivantes :
 - Priorité
 [Exemple](https://docs.google.com/spreadsheets/d/1zJpKHVKTU_ZAW1TgYSs7AwVE5jzUhflpMNLuXGkdG08/edit?gid=0#gid=0)
 Le code à copier est dans "installer le code"
+
 `<!-- Matomo Tag Manager -->`
 `<script>`
   `var _mtm = window._mtm = window._mtm || [];`
@@ -261,7 +262,20 @@ Je devrais faire plus d'articles sur tel sujet pour mon SEO
 # Tester la concurrence par rapport à notre site
 
 [https://fr.semrush.com/](https://fr.semrush.com/)
+
 [https://www.similarweb.com/fr/website/alexa.com/](https://www.similarweb.com/fr/website/alexa.com/)
+
 [https://neilpatel.com/fr/ubersuggest/](https://neilpatel.com/fr/ubersuggest/)
+
 [https://fr.majestic.com/](https://fr.majestic.com/)
+
+[Strategie et décision](https://docs.google.com/spreadsheets/d/18hupX_G1dFneVz6i2X6BuV17G19zJktnh0SGytlhm8w/edit?gid=0#gid=0)
+
+[Conclusion](https://docs.google.com/document/d/17nZ6Jj9o2LNBjLqbItl2SqeY1OMB0EsYgLhKjPuKBrU/edit#heading=h.hp3r2xi0uqmi)
+
+[Pistes pour interpréter mes données](https://docs.google.com/document/d/17OyxoBe_5awrn5itdbzCurPWtwP83oNpWAuJsozwF4Y/edit#heading=h.hp3r2xi0uqmi)
+
+[Comment rédiger un bon article de blog](https://www.sollya.fr/apprendre-marketing/tutoriel-comment-faire-bon-article-blog-guide/?utm_source=udemymatomo)
+
+
 
