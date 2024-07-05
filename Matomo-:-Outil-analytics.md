@@ -254,7 +254,14 @@ Il y a aussi les déclencheurs et les variables pour aller plus loin
 
 Je devrais rédiger plus d'articles sur tel sujet pour ma stratégie 
 > En fonction du nombre de vue sur tel ou tel article
+
 Je devrais faire plus d'articles sur tel sujet pour mon SEO
 > En fonction des mots clés recherchés par les utilisateurs
 
+# Tester la concurrence par rapport à notre site
+
+[https://fr.semrush.com/](https://fr.semrush.com/)
+[https://www.similarweb.com/fr/website/alexa.com/](https://www.similarweb.com/fr/website/alexa.com/)
+[https://neilpatel.com/fr/ubersuggest/](https://neilpatel.com/fr/ubersuggest/)
+[https://fr.majestic.com/](https://fr.majestic.com/)
 
