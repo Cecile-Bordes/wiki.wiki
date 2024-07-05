@@ -173,6 +173,20 @@ Cliquer sur l'icone commentaires puis sur "créer une nouvelle anotation".
 
 ## Les segments personnalisés
 
+Pour cela, il faut aller dans "Visiteurs" > "récapitulatif" et cliquer en haut sur "toutes les visites" puis "ajouter un nouveau segment".
+
+## Créer un rapport e-mail
+
+Aller dans "paramètres" (tout en haut, à droite) > "Personnel" > "Rapport e-mail"
+Sélectionner le bon site.
+
+## Installation de plugins
+
+Aller dans "Paramètres" > "Plate-forme" > "Marché"
+Ou aller sur le site https://plugins.matomo.org/ et télécharger le zip.
+Pour installer le zip, il faut aller dans filezilla > Matomo > Config et ouvrir le fichier config.init.php
+et modifier le paramètre enable_plugin_upload = 1
+Puis mettre le dossier du plugin dans le dossier "plugin".
 
 
 
