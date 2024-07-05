@@ -288,3 +288,4 @@ Si elle ne se fait pas, il faut aller dans Filezilla, sur matomo puis clique dro
 
 [Guide de la cnil pour matomo](https://www.cnil.fr/sites/cnil/files/atoms/files/matomo_analytics_-_exemption_-_guide_de_configuration.pdf)
 
+[Liste d'outils](https://docs.google.com/document/d/1WWqTEPknbcyL8JUglmgV7QDRhB53XFRVwTz6pLtg644/edit#heading=h.qd7gsxkno7ot)
