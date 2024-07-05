@@ -188,5 +188,56 @@ Pour installer le zip, il faut aller dans filezilla > Matomo > Config et ouvrir 
 et modifier le paramètre enable_plugin_upload = 1
 Puis mettre le dossier du plugin dans le dossier "plugin".
 
+**Plugin Custom alerts** : sert à voir si on a un soucis d'audience (chute drastique, augmentation, ...)
+Il s'est installé dans "Personnel" > "Alertes"
+Créer une nouvelle alerte, par exemple "chute traffic".
+Période, mettre jour afin de reçevoir l'alerte immédiatement si besoin.
+Recap des visites
+M'alerter quand les visites sont inférieur à 5
+Ou par exemple pour les 404, quand titre de la page contient 404
+
+Cet outil permet de savoir si son site a craché : https://uptimerobot.com/
+
+# Matomo Tag Manager
+
+Pour le suivi, le mieux est de faire un tableau avec les colonnes suivantes : 
+- Page ciblée
+- Nom de la balise
+- description de la balise
+- action de la balise
+- type de déclencheur
+- configuration du décelencheur
+- conformité RGPD
+- Priorité
+[Exemple](https://docs.google.com/spreadsheets/d/1zJpKHVKTU_ZAW1TgYSs7AwVE5jzUhflpMNLuXGkdG08/edit?gid=0#gid=0)
+Le code à copier est dans "installer le code"
+`<!-- Matomo Tag Manager -->`
+`<script>`
+  `var _mtm = window._mtm = window._mtm || [];`
+  `_mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});`
+  `(function() {`
+    `var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];`
+    `g.async=true; g.src='https://jabstudio.fr/matomo/js/container_hnZVtKaD.js'; s.parentNode.insertBefore(g,s);`
+  `})();`
+`</script>`
+`<!-- End Matomo Tag Manager -->`
+à coller dans la balise <head> de notre site
+_**Le code installé en début du cours peut être remplacé par celui-ci (car sinon, ça va doubler le nombre de visites)**_
+
+Aller dans le menu de gauche "Container form contact" > "créer une nouvelle balise"
+On choisi "Statistiques Matomo"
+Cliquer sur "créer une nouvelle variable"
+Cocher "activer la fonction ne pas suivre" (RGPD friendly)
+Cliquer sur "créer une nouvelle variable"
+Cliquer sur "créer un nouveau déclencheur maintenant"
+On choisi "page vue"
+Cliquer sur "créer un nouveau déclencheur"
+
+Aller tout en haut à droite dans "tag manager". Après l'activation, un nouveau menu en haut apparait "gestionnaire de balises".
+> "gérer conteneur" > "créer un nouveau conteneur"
+
+Nom : Container form contact
+
+
 
 
