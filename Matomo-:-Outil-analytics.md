@@ -277,5 +277,14 @@ Je devrais faire plus d'articles sur tel sujet pour mon SEO
 
 [Comment rédiger un bon article de blog](https://www.sollya.fr/apprendre-marketing/tutoriel-comment-faire-bon-article-blog-guide/?utm_source=udemymatomo)
 
+# Les petits +
 
+[Quelques liens utiles](https://docs.google.com/document/d/1sPAnHRsCvNaGgcGtq4slKF_5U96VR-S_r3v_NjjNdgM/edit#heading=h.hp3r2xi0uqmi)
+
+[Le top des plugins Matomo](https://docs.google.com/document/d/1Qj005FjTMs9tBt8_vAFMlUHQBfSJIBJYkPImEUvw7OM/edit#heading=h.hp3r2xi0uqmi)
+
+> La mise à jour de matomo doit se faire en 1 clic.
+Si elle ne se fait pas, il faut aller dans Filezilla, sur matomo puis clique droit et cocher 777 pour autoriser les droits en écriture.
+
+[Guide de la cnil pour matomo](https://www.cnil.fr/sites/cnil/files/atoms/files/matomo_analytics_-_exemption_-_guide_de_configuration.pdf)
 
