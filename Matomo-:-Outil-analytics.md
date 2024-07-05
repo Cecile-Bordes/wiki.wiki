@@ -200,6 +200,11 @@ Cet outil permet de savoir si son site a craché : https://uptimerobot.com/
 
 # Matomo Tag Manager
 
+Aller tout en haut à droite dans "tag manager". Après l'activation, un nouveau menu en haut apparait "gestionnaire de balises".
+> "gérer conteneur" > "créer un nouveau conteneur"
+
+Nom : Container form contact
+
 Pour le suivi, le mieux est de faire un tableau avec les colonnes suivantes : 
 - Page ciblée
 - Nom de la balise
@@ -232,12 +237,24 @@ Cliquer sur "créer une nouvelle variable"
 Cliquer sur "créer un nouveau déclencheur maintenant"
 On choisi "page vue"
 Cliquer sur "créer un nouveau déclencheur"
+Cliquer sur "créer une nouvelle balise"
 
-Aller tout en haut à droite dans "tag manager". Après l'activation, un nouveau menu en haut apparait "gestionnaire de balises".
-> "gérer conteneur" > "créer un nouveau conteneur"
+Cliquer dans le menu de gauche sur "publier"
 
-Nom : Container form contact
+## Prévisualiser notre taggage
 
+Aller dans le menu de gauche "Prévisualiser et débuggage"
+Si vous souhaitez partager l'aperçu avec quelqu'un d'autre, veuillez ajouter ?mtmPreviewMode=hnZVtKaD ou &mtmPreviewMode=hnZVtKaD à l'URL de votre site Web.
+Lorsque ce mode est activé, le conteneur d'aperçu est automatiquement mis à jour lorsque vous apportez une modification.
+**Exemple** : https://jabstudio.fr/?mtmPreviewMode=hnZVtKaD&mtmSetDebugFlag=1
+Pour quitter le mode, cliquez à gauche sur "desactiver".
+[Documentation](https://matomo.org/guide/tag-manager/getting-started-with-tag-manager/)
 
+Il y a aussi les déclencheurs et les variables pour aller plus loin
+
+Je devrais rédiger plus d'articles sur tel sujet pour ma stratégie 
+> En fonction du nombre de vue sur tel ou tel article
+Je devrais faire plus d'articles sur tel sujet pour mon SEO
+> En fonction des mots clés recherchés par les utilisateurs
 
 
