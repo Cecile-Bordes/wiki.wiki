@@ -45,6 +45,47 @@ Comportement > Titres des pages : Repère les 404 par le titre.
 screencrod : scroll le site (outil pour croller le site)
 https://www.screamingfrog.co.uk/seo-spider/
 
+Comportement > Recherche sur site > Ajout tag dataLayer.push (Tag Manager) sur le site sur la page de résultat de recherche
+Dans Matomo > Tag manager > Variables
+> Dans le javascript de la page de résultat de recherche, bien mettre les attributs dynamiques en minuscule, sans accents, sans espaces, ...
+
+Comportement > Liens sortants : On y voit tous les sous-domaines et leur classement.
+
+Comportement > Evenement : Tag Manager
+Pour la création d'un tag manager, toujours choisir un évènement.
+
+comportement > Contenu
+Carroussel : pratique contestable
+data-track=nom sur chaque slide à mettre sur le site dans chaque slide
+Visible sur matomo dans comportement > Contenu
+
+comportement > Engagement
+Tout en bas, nombre de visite sans revenir
+Et temps passé depuis la dernière visite
+
+comportement > Transition
+Ajout requete dans base quand trop lent : https://fr.matomo.org/faq/how-to/faq_161/
+
+Regex : 
+Termine par $ pour la recherche d'url
+Commence par 
+
+Acquisition > Canaux : 
+site statcounter : stats sur les navigateurs, moteurs de recherche https://statcounter.com/
+
+Acquisition > Campagne
+
+marketing campaign reporting à installer : https://plugins.matomo.org/MarketingCampaignsReporting
+campaign url buider : https://url-builder.openmost.io/
+Remplir les champs
+url : https://formation.cnam.fr/actualites-de-la-formation/inscrivez-vous-au-cnam-1431725.kjsp?RH=ACCUEIL
+utm_source : facebook
+utm_medium : story
+utm_campaign : 2024_T3_promo_formation
+On copie le lien à droite généré : https://formation.cnam.fr/actualites-de-la-formation/inscrivez-vous-au-cnam-1431725.kjsp?RH=ACCUEIL&utm_source=facebook&utm_medium=story&utm_campaign=2024_T3_promo_formation
+Et on l'utilise pour les campagnes
+On peut faire des Qrcodes
+
 
 Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
 
@@ -229,6 +270,8 @@ Attribution multi
 Custom Report (plugin payant)
 Geo-campus : pour configurer des groupes de campus par adresse ip.
 Rollup : permet de voir toutes les données des sites en sous-domaine ()
+Flu des utilisateurs : ce que font les gens sur le site (autant utiliser les funnels avec Tag Manager)
+
 **Plugin Custom alerts** : sert à voir si on a un soucis d'audience (chute drastique, augmentation, ...)
 Il s'est installé dans "Personnel" > "Alertes"
 Créer une nouvelle alerte, par exemple "chute traffic".
