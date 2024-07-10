@@ -87,6 +87,11 @@ Et on l'utilise pour les campagnes
 On peut faire des Qrcodes
 
 
+Lien API URL builder : Api pour externe
+https://api-builder.openmost.io/
+https://http-builder.openmost.io/
+HTTP API Url Builder : Ajout de stats dans matomo (utilisé par exemple par les commerciaux quand ils vendent un produit sans passer par le site)
+
 Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
 
 ## Plugin pour wordpress
