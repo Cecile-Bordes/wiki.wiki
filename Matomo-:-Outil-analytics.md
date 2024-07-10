@@ -100,6 +100,11 @@ Taux de conversion entre 1 et 2% c'est normal.
 Les attributs à mettre dans l'url : https://support.google.com/analytics/answer/9267735?hl=fr
 Declarer un Tag manager et avec le nom mis dans objectifs
 
+
+Segment Taux de rebond : 
+Action de la visite > est égale à > 1
+
+
 Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
 
 ## Plugin pour wordpress
