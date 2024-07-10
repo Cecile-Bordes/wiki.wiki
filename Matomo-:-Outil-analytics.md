@@ -1,14 +1,29 @@
 Matomo : [https://www.udemy.com/course/matomo-analytics-analyse-audience-site-web-guide-complet/](https://www.udemy.com/course/matomo-analytics-analyse-audience-site-web-guide-complet/)
 Les autres formations en ligne : [formation.sollya.fr](formation.sollya.fr)
 
+Formateur Ronan Hello
+Matthieu Aubry - societe InnoCraft pour création de Matomo
+
 slides de la formation : [Google drive](https://drive.google.com/file/d/1P4u-3KuvYOACJDaBgB-1sJY3tiONmNB9/view)
 FAQ : https://formations-sollya.notion.site/FAQ-Formation-Matomo-Web-Analytics-8278c4b72ca245c5b4004dec84a5dea0
+
+Dans la console log, taper window et on a toutes les infos de l'utilisateur
+taper navigator et on a tout sur le navigateur.
 
 Les KPIs (indicateurs clés de performances)
 Mesurer les contenus les plus populaires
 Quelle formation marche le mieux
+Taux de rebond Matomo HeartBeat sert à déposer un timer et voir si l'utilisateur scroll et dans ce cas l'utilisateur n'est pas dans le taux de rebond (lecture article)
+Taux de rebond à 60 - 80 : normal
+Taux de rebond à 20 : très bien, trop bien, pas normal.
 
-Matomo respecte la RGPD, on est propriétaire de la donnée et on peut l'heberger ou on veut.
+Pages vues, les téléchargements.
+Baliser des actions personnalisées.
+
+Matomo respecte la RGPD, on est propriétaire de la donnée et on peut l'héberger ou on veut.
+Dans parametres > Vie privée : prendre le code matomo et le mettre dans la page "Mentions légales"
+_paq.push(['RGPD']); : ligne de code qui permet de savoir si on respecte le rgpd ou non.
+
 Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
 
 ## Plugin pour wordpress
@@ -188,6 +203,7 @@ Pour installer le zip, il faut aller dans filezilla > Matomo > Config et ouvrir 
 et modifier le paramètre enable_plugin_upload = 1
 Puis mettre le dossier du plugin dans le dossier "plugin".
 
+Attribution multi
 **Plugin Custom alerts** : sert à voir si on a un soucis d'audience (chute drastique, augmentation, ...)
 Il s'est installé dans "Personnel" > "Alertes"
 Créer une nouvelle alerte, par exemple "chute traffic".
