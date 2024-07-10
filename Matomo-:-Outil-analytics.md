@@ -24,6 +24,19 @@ Matomo respecte la RGPD, on est propriétaire de la donnée et on peut l'héberg
 Dans parametres > Vie privée : prendre le code matomo et le mettre dans la page "Mentions légales"
 _paq.push(['RGPD']); : ligne de code qui permet de savoir si on respecte le rgpd ou non.
 
+Dans le tableau de bord
+En haut dans tableau de bord, on peut créer plusieurs tableaux de bords
+Pour les rapports, en bas, 2eme picto en vert, cliquer sur changer de visualisation > Engagement visiteur (permet d'avoir plus de données, taux de rebond, ...)
+
+Export (icon vert en bas des blocs) TSV (excel), json ou xml
+On peut faire une recherche (icon vert en bas des blocs) par regex (on demande à chatgpt)
+
+Visiteurs > Recapitulatif > Temporalité
+Ajouter des anotations sur les dates des campagnes, les mises à jour de google, ...
+
+
+
+
 Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
 
 ## Plugin pour wordpress
@@ -204,6 +217,8 @@ et modifier le paramètre enable_plugin_upload = 1
 Puis mettre le dossier du plugin dans le dossier "plugin".
 
 Attribution multi
+Custom Report (plugin payant)
+Rollup : permet de voir toutes les données des sites en sous-domaine ()
 **Plugin Custom alerts** : sert à voir si on a un soucis d'audience (chute drastique, augmentation, ...)
 Il s'est installé dans "Personnel" > "Alertes"
 Créer une nouvelle alerte, par exemple "chute traffic".
