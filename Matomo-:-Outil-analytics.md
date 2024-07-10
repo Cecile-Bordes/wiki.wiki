@@ -104,6 +104,19 @@ Declarer un Tag manager et avec le nom mis dans objectifs
 Segment Taux de rebond : 
 Action de la visite > est égale à > 1
 
+Parametres > Site web > dimensions personnalisées
+Creer une dimension d'action "categorie Formation"
+Se retrouve dans Tableau de bord > Comportement > 
+Il faut ajouter un tag Manager sur le site
+
+`dataLayer.push({`
+`episode: {`
+ `slug: "telecharger-installer-matomo-serveur-web",`
+ `name: "",`
+ `number: 3`
+`...`
+
+Puis on fait un segment.
 
 Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
 
