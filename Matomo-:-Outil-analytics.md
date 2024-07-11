@@ -17,21 +17,7 @@ FAQ : https://formations-sollya.notion.site/FAQ-Formation-Matomo-Web-Analytics-8
 - les téléchargements
 - Inscription à la newsletter
 
-Acquisition > Canaux : 
-site statcounter : stats sur les navigateurs, moteurs de recherche https://statcounter.com/
 
-Acquisition > Campagne
-
-marketing campaign reporting à installer : https://plugins.matomo.org/MarketingCampaignsReporting
-campaign url buider : https://url-builder.openmost.io/
-Remplir les champs
-url : https://formation.cnam.fr/actualites-de-la-formation/inscrivez-vous-au-cnam-1431725.kjsp?RH=ACCUEIL
-utm_source : facebook
-utm_medium : story
-utm_campaign : 2024_T3_promo_formation
-On copie le lien à droite généré : https://formation.cnam.fr/actualites-de-la-formation/inscrivez-vous-au-cnam-1431725.kjsp?RH=ACCUEIL&utm_source=facebook&utm_medium=story&utm_campaign=2024_T3_promo_formation
-Et on l'utilise pour les campagnes
-On peut faire des Qrcodes
 
 
 Lien API URL builder : Api pour externe
@@ -250,6 +236,23 @@ Toujours dans l'onglet acquisition
 Il suffit de remplir au moins les 2 premiers input puis de générer l'url 
 https://jabstudio.fr/?mtm_campaign=campagne-reduction
 
+## Acquisition > Canaux : 
+
+
+## Acquisition > Campagne
+
+marketing campaign reporting à installer : https://plugins.matomo.org/MarketingCampaignsReporting
+campaign url buider : https://url-builder.openmost.io/
+Remplir les champs
+url : https://formation.cnam.fr/actualites-de-la-formation/inscrivez-vous-au-cnam-1431725.kjsp?RH=ACCUEIL
+utm_source : facebook
+utm_medium : story
+utm_campaign : 2024_T3_promo_formation
+On copie le lien à droite généré : https://formation.cnam.fr/actualites-de-la-formation/inscrivez-vous-au-cnam-1431725.kjsp?RH=ACCUEIL&utm_source=facebook&utm_medium=story&utm_campaign=2024_T3_promo_formation
+Et on l'utilise pour les campagnes
+On peut faire des Qrcodes
+
+
 ## Les objectifs : 
 
 Dans objectifs > Créer les objectifs
@@ -408,3 +411,5 @@ https://www.screamingfrog.co.uk/seo-spider/
 Regex : 
 Termine par $ pour la recherche d'url
 Commence par 
+
+site statcounter : stats sur les navigateurs, moteurs de recherche [https://statcounter.com/](https://statcounter.com/)
