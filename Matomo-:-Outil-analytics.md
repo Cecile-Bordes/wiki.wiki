@@ -1,74 +1,21 @@
 Matomo : [https://www.udemy.com/course/matomo-analytics-analyse-audience-site-web-guide-complet/](https://www.udemy.com/course/matomo-analytics-analyse-audience-site-web-guide-complet/)
 Les autres formations en ligne : [formation.sollya.fr](formation.sollya.fr)
 
-Formateur Ronan Hello
+**Formateur Ronan Hello**
+[https://ronan-hello.fr/series/matomo](https://ronan-hello.fr/series/matomo)
 Matthieu Aubry - societe InnoCraft pour création de Matomo
 
 slides de la formation : [Google drive](https://drive.google.com/file/d/1P4u-3KuvYOACJDaBgB-1sJY3tiONmNB9/view)
+
 FAQ : https://formations-sollya.notion.site/FAQ-Formation-Matomo-Web-Analytics-8278c4b72ca245c5b4004dec84a5dea0
 
-Dans la console log, taper window et on a toutes les infos de l'utilisateur
-taper navigator et on a tout sur le navigateur.
+# Les KPIs (indicateurs clés de performances) : 
 
-Les KPIs (indicateurs clés de performances)
-Mesurer les contenus les plus populaires
-Quelle formation marche le mieux
-Taux de rebond Matomo HeartBeat sert à déposer un timer et voir si l'utilisateur scroll et dans ce cas l'utilisateur n'est pas dans le taux de rebond (lecture article)
-Taux de rebond à 60 - 80 : normal
-Taux de rebond à 20 : très bien, trop bien, pas normal.
-
-Pages vues, les téléchargements.
-Baliser des actions personnalisées.
-
-Matomo respecte la RGPD, on est propriétaire de la donnée et on peut l'héberger ou on veut.
-Dans parametres > Vie privée : prendre le code matomo et le mettre dans la page "Mentions légales"
-_paq.push(['RGPD']); : ligne de code qui permet de savoir si on respecte le rgpd ou non.
-
-Dans le tableau de bord
-En haut dans tableau de bord, on peut créer plusieurs tableaux de bords
-Pour les rapports, en bas, 2eme picto en vert, cliquer sur changer de visualisation > Engagement visiteur (permet d'avoir plus de données, taux de rebond, ...)
-
-Export (icon vert en bas des blocs) TSV (excel), json ou xml
-On peut faire une recherche (icon vert en bas des blocs) par regex (on demande à chatgpt)
-
-Visiteurs > Recapitulatif > Temporalité
-Ajouter des anotations sur les dates des campagnes, les mises à jour de google, ...
-
-On peut cliquer sur la carte jusqu'à obtenir les villes
-
-Mardi > 11h : Lancement des newsletters ou campagnes
-
-Comportement > Pages > duplicate content sur la home (manque 301)
-
-Comportement > Titres des pages : Repère les 404 par le titre.
-
-screencrod : scroll le site (outil pour croller le site)
-https://www.screamingfrog.co.uk/seo-spider/
-
-Comportement > Recherche sur site > Ajout tag dataLayer.push (Tag Manager) sur le site sur la page de résultat de recherche
-Dans Matomo > Tag manager > Variables
-> Dans le javascript de la page de résultat de recherche, bien mettre les attributs dynamiques en minuscule, sans accents, sans espaces, ...
-
-Comportement > Liens sortants : On y voit tous les sous-domaines et leur classement.
-
-Comportement > Evenement : Tag Manager
-Pour la création d'un tag manager, toujours choisir un évènement.
-
-comportement > Contenu
-Carroussel : pratique contestable
-data-track=nom sur chaque slide à mettre sur le site dans chaque slide
-Visible sur matomo dans comportement > Contenu
-
-comportement > Engagement
-Tout en bas, nombre de visite sans revenir
-Et temps passé depuis la dernière visite
-
-comportement > Transition
-Ajout requete dans base quand trop lent : https://fr.matomo.org/faq/how-to/faq_161/
-
-Regex : 
-Termine par $ pour la recherche d'url
-Commence par 
+- Mesurer les contenus les plus populaires
+- Quelle formation marche le mieux
+- les pages vues
+- les téléchargements
+- Inscription à la newsletter
 
 Acquisition > Canaux : 
 site statcounter : stats sur les navigateurs, moteurs de recherche https://statcounter.com/
@@ -194,6 +141,7 @@ Et on coche Oui à la question d'après.
 
 Mettre dans la page des mentions légales le code que l'on va trouver dans l'onglet Vie Privée > Désinscription des utilisateurs
 Cocher "Activer la prise en charge de "Ne pas Suivre" 
+_paq.push(['RGPD']); : ligne de code qui permet de savoir si on respecte le rgpd ou non.
 
 Dans systeme > Paramètres généraux > live, cocher "Désactiver le journal des visites et le profil du visiteur"
 
@@ -222,9 +170,20 @@ Aller dans l'onglet "tableau de bord" > Cliquer en haut à droite sur tableau de
 
 Exemples de tableaux de bord : https://docs.google.com/document/d/1AgZ7qw6ipL7SB0JziOmNRCUzlxf8A4WqWhYwzI3oe6k/edit#heading=h.hp3r2xi0uqmi
 
+En haut dans tableau de bord, on peut créer plusieurs tableaux de bords
+Pour les rapports, en bas, 2eme picto en vert, cliquer sur changer de visualisation > Engagement visiteur (permet d'avoir plus de données, taux de rebond, ...)
+
+Export (icon vert en bas des blocs) TSV (excel), json ou xml
+On peut faire une recherche (icon vert en bas des blocs) par regex (on demande à chatgpt)
+
+Visiteurs > Recapitulatif > Temporalité
+Ajouter des annotations sur les dates des campagnes, les mises à jour de google, ...
+On peut cliquer sur la carte jusqu'à obtenir les villes
+
 ### Onglet Horaires dans Visiteurs : 
 
-Onglet intéressant, pour notament publier les articles de Blog à l'horaire dans la journée ou il y a le plus de visiteurs.
+Onglet intéressant, pour notamment publier les articles de Blog à l'horaire dans la journée ou il y a le plus de visiteurs.
+> **Mardi > 11h : Lancement des newsletters ou campagnes**
 
 **Les personnas marketing : **
 
@@ -233,15 +192,41 @@ Onglet intéressant, pour notament publier les articles de Blog à l'horaire dan
 ## Comportement : 
 
 **Pages** : on peut classer les plus vues et regarder le temps passé.
-Utile pour voir les pages les plus populaires
+Utile pour voir les pages les plus populaires.
+> Focus sur le duplicate content sur la home (manque 301)
+Exemples : 
+https://www.cnam.fr/portail/conservatoire-national-des-arts-et-metiers-accueil-821166.kjsp
+https://www.cnam.fr/portail/accueil-conservatoire-national-des-arts-et-metiers-821166.kjsp
+https://www.cnam.fr/portail/conservatoire-national-des-arts-et-metiers-821166.kjsp
+https://www.cnam.fr/portail/conservatoire-national-des-arts-et-metiers-accueil-821166.kjsp?RH=ACCUEIL
+
+**Titres des pages** : Repère les 404 par le titre.
 
 **Pages d'entrée** : utile pour voir par exemple si les landings pages sont bien utilisées par exemple.
 Si la page d'entrée et de sortie la plus vue est par exemple une landing page, cela pourrait permettre de retravailler le maillage interne de cette page afin que le parcours utilisateur soit plus long.
 
 **Recherche sur le site** : Il y a de la data uniquement si il y a un moteur de recherche sur le site même. Utilise pour connaitre les mots clés les plus utilisés par une personne. On peut utiliser cette donnée pour créer du contenu en partant des mots clés.
+Ajout tag dataLayer.push (Tag Manager) sur le site sur la page de résultat de recherche
+Dans Matomo > Tag manager > Variables
+> Dans le javascript de la page de résultat de recherche, bien mettre les attributs dynamiques en minuscule, sans accents, sans espaces, ...
+
+**Liens sortants** : On y voit tous les sous-domaines et leur classement.
 
 **Transition** : Nous permet de savoir d'ou vient un utilisateur qui est sur telle page et ou il va par la suite.
 Utiliser le plugin payant "user flow" pour avoir cela sur des groupes de pages
+Ajout requete dans base quand trop lent : https://fr.matomo.org/faq/how-to/faq_161/
+
+**Evenement** : Tag Manager
+Pour la création d'un tag manager, toujours choisir un évènement.
+
+**Contenu**
+Carroussel : pratique contestable
+data-track=nom sur chaque slide à mettre sur le site dans chaque slide
+Visible sur matomo dans comportement > Contenu
+
+**Engagement**
+Tout en bas, nombre de visite sans revenir
+Et temps passé depuis la dernière visite
 
 **Performances** : lighthouse de la console log
 
@@ -404,3 +389,22 @@ Si elle ne se fait pas, il faut aller dans Filezilla, sur matomo puis clique dro
 [Guide de la cnil pour matomo](https://www.cnil.fr/sites/cnil/files/atoms/files/matomo_analytics_-_exemption_-_guide_de_configuration.pdf)
 
 [Liste d'outils](https://docs.google.com/document/d/1WWqTEPknbcyL8JUglmgV7QDRhB53XFRVwTz6pLtg644/edit#heading=h.qd7gsxkno7ot)
+
+--
+
+### Les petites astuces et les définitions :
+
+_Dans la console log, taper window et on a toutes les infos de l'utilisateur_
+_taper navigator et on a tout sur le navigateur._
+
+**Taux de rebond Matomo : **
+HeartBeat sert à déposer un timer et voir si l'utilisateur scroll et dans ce cas l'utilisateur n'est pas dans le taux de rebond (lecture article)
+Taux de rebond à 60 - 80 : normal
+Taux de rebond à 20 : très bien, trop bien, pas normal.
+
+screencrod : scroll le site (outil pour crawler le site)
+https://www.screamingfrog.co.uk/seo-spider/
+
+Regex : 
+Termine par $ pour la recherche d'url
+Commence par 
