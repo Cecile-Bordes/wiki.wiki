@@ -18,39 +18,6 @@ FAQ : https://formations-sollya.notion.site/FAQ-Formation-Matomo-Web-Analytics-8
 - Inscription à la newsletter
 
 
-
-
-Lien API URL builder : Api pour externe
-https://api-builder.openmost.io/
-https://http-builder.openmost.io/
-HTTP API Url Builder : Ajout de stats dans matomo (utilisé par exemple par les commerciaux quand ils vendent un produit sans passer par le site)
-
-
-OBJECTIFS 
-
-Gérer les objectifs : toujours choisir "Envoi un évènement"
-Taux de conversion entre 1 et 2% c'est normal.
-Les attributs à mettre dans l'url : https://support.google.com/analytics/answer/9267735?hl=fr
-Declarer un Tag manager et avec le nom mis dans objectifs
-
-
-Segment Taux de rebond : 
-Action de la visite > est égale à > 1
-
-Parametres > Site web > dimensions personnalisées
-Creer une dimension d'action "categorie Formation"
-Se retrouve dans Tableau de bord > Comportement > 
-Il faut ajouter un tag Manager sur le site
-
-`dataLayer.push({`
-`episode: {`
- `slug: "telecharger-installer-matomo-serveur-web",`
- `name: "",`
- `number: 3`
-`...`
-
-Puis on fait un segment.
-
 Les liens utiles pour la formation Matomo : [Google doc](https://docs.google.com/document/d/1dicoBg4yPMhbtyVHTwJuqnyD4fmHEk7awjPR8eJ48pg/edit#heading=h.qd7gsxkno7ot)
 
 ## Plugin pour wordpress
@@ -261,6 +228,13 @@ Revenu de l'objectif : c'est un chiffre qui correspond à un score
 
 [Les KPIs principaux](https://docs.google.com/document/d/1UQiM67U5BzsEbKxzzx-_ic87Y4gVOEivPzMeeHD_aE4/edit#heading=h.hp3r2xi0uqmi)
 
+OBJECTIFS 
+
+Gérer les objectifs : toujours choisir "Envoi un évènement"
+Taux de conversion entre 1 et 2% c'est normal.
+Les attributs à mettre dans l'url : https://support.google.com/analytics/answer/9267735?hl=fr
+Declarer un Tag manager et avec le nom mis dans objectifs
+
 ## Les annotations : 
 
 Permet d'ajouter un évènement sur mon graphique. Par exemple "refonte graphique du site".
@@ -271,6 +245,22 @@ Cliquer sur l'icone commentaires puis sur "créer une nouvelle anotation".
 ## Les segments personnalisés
 
 Pour cela, il faut aller dans "Visiteurs" > "récapitulatif" et cliquer en haut sur "toutes les visites" puis "ajouter un nouveau segment".
+Segment Taux de rebond : 
+Action de la visite > est égale à > 1
+
+Parametres > Site web > dimensions personnalisées
+Creer une dimension d'action "categorie Formation"
+Se retrouve dans Tableau de bord > Comportement > 
+Il faut ajouter un tag Manager sur le site
+
+`dataLayer.push({`
+`episode: {`
+ `slug: "telecharger-installer-matomo-serveur-web",`
+ `name: "",`
+ `number: 3`
+`...`
+
+Puis on fait un segment.
 
 ## Créer un rapport e-mail
 
@@ -413,3 +403,9 @@ Termine par $ pour la recherche d'url
 Commence par 
 
 site statcounter : stats sur les navigateurs, moteurs de recherche [https://statcounter.com/](https://statcounter.com/)
+
+**Lien API URL builder : **
+Api pour externe
+[https://api-builder.openmost.io/](https://api-builder.openmost.io/)
+[https://http-builder.openmost.io/](https://http-builder.openmost.io/)
+HTTP API Url Builder : Ajout de stats dans matomo (utilisé par exemple par les commerciaux quand ils vendent un produit sans passer par le site).
