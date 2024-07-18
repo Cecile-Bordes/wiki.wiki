@@ -335,6 +335,17 @@ Cliquer sur "créer une nouvelle balise"
 
 Cliquer dans le menu de gauche sur "publier"
 
+concernant la définition des objectifs, je vous invite à configurer les objectifs en vous basant sur la réception d'un événement personnalisé et non à partir de l'ID de l'objectif.
+En d'autres termes, vous devez émettre un événement depuis le Tag Manager, et cet événement doit être utilisé pour définir un objectif.
+
+Il existe deux moyens de tracker des événements :
+- Créer une balise et un déclencheur par élément à suivre. C'est ce que l'on appelle le "soft tracking", on s'appuie sur la structure HTML/CSS du site web.
+
+- Créer une balise unique, un déclencheur unique et quatres variables. Cette configuration permet de récupérer une information émise depuis le site web, c'est donc du "hard tracking", mais cela nécessite de faire des évolutions techniques au niveau du site. (Ajout d'un dataLayer)
+
+Dans le soft tracking, c'est l'équipe marketing qui est autonome, dans le jard tracking c'est l'équipe technique qui se charge de la collecte de données.
+
+
 ## Prévisualiser notre taggage
 
 Aller dans le menu de gauche "Prévisualiser et débuggage"
