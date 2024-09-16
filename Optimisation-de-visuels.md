@@ -39,8 +39,34 @@ Le grand intérêt du format PNG est que celui-ci supporte la transparence, avec
 
 Pour tous vos visuels, choisissez une dimension comprise entre 1600px et 1900px (en largeur), et un poids n’excédant pas 1Mo. Il s’agit du compromis idéal pour garantir un affichage et un temps de charge optimaux👌.
 
+### Comment bien enregistrer et compresser vos images ?
+
+Maintenant que nous avons vu quels étaient les formats, voyons comment en optimiser le poids. En trois étapes :
+
+* Réduire les dimensions de l’image.
+* Enregistrer l’image « proprement » pour en réduire le poids.
+* Compresser l’image en utilisant des outils.
+* Réduire les dimensions de l’image
+* La plupart des appareils photos et smartphones captent des visuels en Haute Résolution, ce qui donne des fichiers « volumineux » en taille. Cette taille est exprimée en pixels : 6000x4000px, en associant également une densité de pixels par pouces (72dpi, 150 dpi, 300dpi…).
+
+> En réduisant la taille du fichier (en passant à 1920x1280px, par exemple) et en passant sa résolution à 72dpi, vous réduirez déjà de manière significative le poids du fichier.
+
+### Enregistrer l’image « proprement » pour en réduire le poids
+
+Si vous faites le choix (certainement judicieux) d’enregistrer votre fichier au format JPEG, alors vous allez pouvoir préciser un ratio de compression, exprimé en pourcentage :
+
+**Ça va de 0%** : hyper optimisé mais qualité médiocre
+**Jusqu’à 100%** : peu optimisé mais qualité supérieure
+En fonction du type de visuel et de l’utilisation que vous souhaitez en faire, optez pour un ratio compris entre 51% et 75%.
+
+Si vous utilisez Photoshop, il faut passer par « Fichier > Exporter > Enregistrer pour le web » et définir les paramètres d’exportation. En modifiant ces paramètres, Photoshop vous indique le poids final du fichier exporté.
+
 ### Quel outil ?
 
 si vous n’avez pas Photoshop pour réaliser ce travail d’optimisation en deux temps trois mouvements, pas de panique ! Il existe de nombreux outils gratuits sur Internet qui vous aideront : [XnView](https://www.xnview.com/fr/xnviewmp/), [Optimizilla](https://imagecompressor.com/fr/), [compressor.io](https://compressor.io/), etc.
+
+Il existe plusieurs services en ligne qui permettent d’optimiser vos visuels, comme [tinypng.com](https://tinypng.com/) ou [tinyjpg.com](https://tinyjpg.com/). Ces deux outils, identiques, sont gratuits. Après avoir uploadé votre visuel, celui-ci est compressé et vous n’avez plus qu’à télécharger le fichier optimisé avant de l’intégrer à votre site.
+
+Si vous êtes utilisateur de Mac, alors nous vous recommandons d’installer un petit logiciel (gratuit lui aussi) : [ImageOptim](https://imageoptim.com/fr.html). Une fois le logiciel lancé, vous faites glisser votre fichier sur la fenêtre du logiciel, et votre visuel est automatiquement optimisé.
 
 **Pour en savoir + :** https://developers.google.com/search/docs/appearance/google-images?hl=fr
