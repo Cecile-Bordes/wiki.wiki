@@ -60,6 +60,7 @@ Maintenant que nous avons vu quels étaient les formats, voyons comment en optim
 Si vous faites le choix (certainement judicieux) d’enregistrer votre fichier au format JPEG, alors vous allez pouvoir préciser un ratio de compression, exprimé en pourcentage :
 
 **Ça va de 0%** : hyper optimisé mais qualité médiocre
+
 **Jusqu’à 100%** : peu optimisé mais qualité supérieure
 En fonction du type de visuel et de l’utilisation que vous souhaitez en faire, optez pour un ratio compris entre 51% et 75%.
 
