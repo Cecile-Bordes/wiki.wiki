@@ -13,7 +13,7 @@ Le nom de fichier peut donner à Google des indices très légers sur l'objet de
 il faut lui ajouter un titre ou un petit texte qui sera très utile pour l'accessibilité et pour le référencement.
 En effet, Google utilise le contenu de la page, y compris les légendes et le titre des éléments visuels, pour déterminer l'objet des images qui y figurent.
 
-Conseillé : <img src="chiot-puppy.jpg" alt="Chiot dalmatien en train de jouer à la balle"/>
+Conseillé : `<img src="chiot-puppy.jpg" alt="Chiot dalmatien en train de jouer à la balle"/>`
 
 ## Leur format / extension : 
 
