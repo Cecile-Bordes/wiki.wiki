@@ -69,7 +69,7 @@ Si vous utilisez Photoshop, il faut passer par « Fichier > Exporter > Enregistr
 
 si vous n’avez pas Photoshop pour réaliser ce travail d’optimisation en deux temps trois mouvements, pas de panique ! Il existe de nombreux outils gratuits sur Internet qui vous aideront : [XnView](https://www.xnview.com/fr/xnviewmp/), [Optimizilla](https://imagecompressor.com/fr/), [compressor.io](https://compressor.io/), etc.
 
-Il existe plusieurs services en ligne qui permettent d’optimiser vos visuels, comme [tinypng.com](https://tinypng.com/) ou [tinyjpg.com](https://tinyjpg.com/). Ces deux outils, identiques, sont gratuits. Après avoir uploadé votre visuel, celui-ci est compressé et vous n’avez plus qu’à télécharger le fichier optimisé avant de l’intégrer à votre site.
+Après avoir uploadé votre visuel, celui-ci est compressé et vous n’avez plus qu’à télécharger le fichier optimisé avant de l’intégrer à votre site.
 
 Si vous êtes utilisateur de Mac, alors nous vous recommandons d’installer un petit logiciel (gratuit lui aussi) : [ImageOptim](https://imageoptim.com/fr.html). Une fois le logiciel lancé, vous faites glisser votre fichier sur la fenêtre du logiciel, et votre visuel est automatiquement optimisé.
 
