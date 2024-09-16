@@ -22,6 +22,7 @@ Usuellement, nous distinguons aujourd’hui trois principaux formats pour les vi
 1. JPEG (ou JPG)
 2. GIF
 3. PNG
+4. WEBP
 
 **Le format JPEG**
 Il s’agit du format que vous devez préférer pour vos photos, et plus généralement pour les images utilisant un spectre de couleurs et de contrastes très large (plus de 16 millions de couleurs gérées). Attention néanmoins, le format JPEG ne supporte pas la transparence, chaque pixel d’un fichier JPEG est « plein ». Par ailleurs, une compression excessive d’un fichier JPEG dégradera la qualité de celui-ci.
@@ -34,6 +35,9 @@ Aujourd’hui, nous lui préférons les format SVG ou PNG, plus performants.
 **Le format PNG**
 Le format PNG permet d’enregistrer vos visuels sans perte de qualité, à la différence du format JPEG. Néanmoins, cela se ressentira sur la balance, avec un poids supérieur.
 Le grand intérêt du format PNG est que celui-ci supporte la transparence, avec couche Alpha. Ce qui signifie qu’en plus d’une couleur (composée de rouge, de vert et de bleu – RGB), chaque pixel porte une notion d’opacité.
+
+**Le format WEBP**
+C'est le plus optimisé aujourd'hui pour le web.
 
 ## Optimiser le poids : 
 
